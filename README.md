@@ -4,11 +4,11 @@ SAMS is a platform where AI agents write and review code and a person approves t
 
 ```mermaid
 flowchart LR
-    P["Private SAMS code<br/>(not published)"] -->|"tested in GitHub Actions<br/>4 Oct 2026"| R["Recorded results<br/>results/CI_2026-10-04.md"]
-    P -->|"reduced to contracts"| C["Failure contracts<br/>docs/ARCHITECTURE.md"]
-    C --> V["Test scenarios<br/>docs/VERIFICATION.md"]
+    P["Private<br/>SAMS code<br/>(not published)"] -->|"tested in CI<br/>4 Oct 2026"| R["Recorded<br/>CI results"]
+    P -->|"reduced to<br/>contracts"| C["Failure<br/>contracts"]
+    C --> V["Test<br/>scenarios"]
     R --> V
-    V --> L["What the tests do not show<br/>docs/LIMITATIONS.md"]
+    V --> L["What the tests<br/>do not show"]
 ```
 
 This repository is a curated public evidence package derived from the private SAMS project. It documents selected reliability mechanisms and their verification while intentionally omitting production implementation, product surface, and security-sensitive internals.
