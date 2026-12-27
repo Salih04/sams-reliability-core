@@ -1,4 +1,4 @@
-# SAMS — reliability evidence
+# SAMS: reliability evidence
 
 SAMS is a platform where AI agents write and review code and a person approves the result. It is a private project built by two people. This repository is the public part: it states the failure cases the system has to survive (a dropped connection, two people deciding at once, a reused refresh token), the tests that were run against them, and what those tests do not prove. It contains no application code, so nothing here can be run.
 
