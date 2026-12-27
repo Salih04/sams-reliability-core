@@ -41,8 +41,8 @@ This project has not served production traffic and has not been load-tested. Tem
 
 ## Authorship and AI Use
 
-SAMS is a two-person project, and I am one of the two developers and authored 111 of the 124 pull requests merged by the two of us.\
-Salih is responsible for architecture decisions, technical requirements, code review, and acceptance criteria.\
+SAMS is a two-person project. I am one of the two developers and authored 111 of the 124 pull requests merged by the two of us.\
+I am responsible for architecture decisions, technical requirements, code review and acceptance criteria.\
 Salih designed cursor-based event replay and the replay-to-live handoff, Temporal workflows with restart-durable approval steps, and organization-scoped tenant isolation.\
 AI coding agents were used as implementation tools.\
 Salih reviews changes and requires automated tests, including integration tests where applicable, before accepting them.
